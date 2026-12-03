@@ -1,0 +1,38 @@
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Test / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments / secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Project outputs
+downloads/
+*.jpg
+*.jpeg
+*.png
+
+# Local workspace
+PROJECT_STATE.md
+.opencode/

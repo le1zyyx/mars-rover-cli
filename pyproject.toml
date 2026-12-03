@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mars-rover-cli"
+version = "1.0.0"
+description = "Resilient Python CLI client for the NASA Mars Rover Photos API"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.31.0,<3.0.0",
+  "Pillow>=10.0.0,<12.0.0",
+  "urllib3>=2.0.0,<3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0,<9.0.0",
+]
+
+[project.scripts]
+mars-rover-cli = "nasa_mars_api:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.setuptools]
+py-modules = ["nasa_mars_api"]
